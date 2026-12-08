@@ -60,7 +60,7 @@
     "node": "^24.21.0"
   },
   "dependencies": {
-    "@fastify/static": "^10.1.5",
+    "@fastify/static": "^11.0.0",
     "chokidar": "^5.0.0",
     "fastify": "^5.12.5",
     "ws": "^8.22.0"
