@@ -36,7 +36,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24.23.0",
+      "version": "26.15.0",
       "onFail": "error"
     }
   },
@@ -57,7 +57,7 @@
     "tsx": "^4.23.15"
   },
   "engines": {
-    "node": "^24.21.0"
+    "node": "^26.0.0"
   },
   "dependencies": {
     "@fastify/static": "^10.1.5",
