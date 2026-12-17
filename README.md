@@ -67,9 +67,9 @@ hollow --open     # also open the browser
 
 ### From source
 
-Use Node.js 24.21.0 (the current LTS, pinned in `.node-version` and
-`package.json`) and pnpm 12.9.1. Project tooling requires this exact Node
-version; the published CLI supports Node 24.21.0 and later releases of Node 24.
+Use Node.js 26.15.0 (pinned in `.node-version` and `package.json`) and the pnpm
+version pinned in `package.json`. Project tooling requires this exact Node
+version; the published CLI supports Node 24.21+ and 26.15+.
 
 ```bash
 git clone https://github.com/acaylor/agent-hollow

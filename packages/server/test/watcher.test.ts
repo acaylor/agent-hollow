@@ -94,7 +94,7 @@ describe('SourceWatcher - subagents from source metadata', () => {
       watcher.start();
       expect(chokidarWatchSpy).toHaveBeenCalledWith(
         ['/virtual/codex/sessions/2026/06/20'],
-        expect.objectContaining({ usePolling: true, interval: 1_000 }),
+        expect.objectContaining({ backend: 'polling', pollingInterval: 1_000 }),
       );
     } finally {
       await watcher.stop();
