@@ -71,8 +71,8 @@ export class SourceWatcher {
       depth: this.source.depth ?? 6,
       ignoreInitial: false,
       alwaysStat: true,
-      usePolling: true,
-      interval: 1_000,
+      backend: 'polling',
+      pollingInterval: 1_000,
       // Ignore only CONFIRMED non-.jsonl files (without stats we must not:
       // would cut off tree traversal).
       ignored: (path, stats) => stats?.isFile() === true && !path.endsWith('.jsonl'),
