@@ -225,7 +225,7 @@ importers:
         version: link:../shared
       '@pixi/react':
         specifier: ^9.0.0
-        version: 9.0.0(@types/react@19.3.4)(pixi.js@8.23.0)(react@19.3.1)
+        version: 9.0.1(@types/react@19.3.4)(pixi.js@8.23.0)(react@19.3.1)
       '@pixi/tilemap':
         specifier: ^5.0.2
         version: 5.0.2(pixi.js@8.23.0)
@@ -607,10 +607,10 @@ packages:
   '@pinojs/redact@0.4.0':
     resolution: {integrity: sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==}
 
-  '@pixi/react@9.0.0':
-    resolution: {integrity: sha512-fNNhz3tWN3L728mJnyfX5i/kuc5jgNonfiLpmNVZI9oTye9zMEqxfPEB3ZD8+5vwlCXUpaVfwxj2qurbeB2AOg==}
+  '@pixi/react@9.0.1':
+    resolution: {integrity: sha512-GSIymjp4mR5rxPfjOSJmtGH15H3V04OqkTCkLzm48o18C8v5C7/RRA/oWSm1mbowtcn4TWA74ti+tdUloD/LCQ==}
     peerDependencies:
-      '@pixi/3d': ^0.1.0
+      '@pixi/3d': ^0.1.0 || ^0.2.0
       pixi.js: ^8.2.6
       react: '>=19.0.0'
     peerDependenciesMeta:
@@ -2134,7 +2134,7 @@ snapshots:
 
   '@pinojs/redact@0.4.0': {}
 
-  '@pixi/react@9.0.0(@types/react@19.3.4)(pixi.js@8.23.0)(react@19.3.1)':
+  '@pixi/react@9.0.1(@types/react@19.3.4)(pixi.js@8.23.0)(react@19.3.1)':
     dependencies:
       its-fine: 2.1.1(@types/react@19.3.4)(react@19.3.1)
       pixi.js: 8.23.0
