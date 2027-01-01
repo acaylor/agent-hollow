@@ -231,7 +231,7 @@ importers:
         version: 5.0.2(pixi.js@8.23.0)
       pixi-viewport:
         specifier: ^7.1.0
-        version: 7.1.0(pixi.js@8.23.0)
+        version: 7.1.2(pixi.js@8.23.0)
       pixi.js:
         specifier: ^8.23.0
         version: 8.23.0
@@ -1500,8 +1500,8 @@ packages:
     resolution: {integrity: sha512-bk1ZMTwG/Vymx+zPoa28MhNzucFvXJWp3csrSuxuHPSMeUettaCoQ5Jvg07mtC4JGNpcfTwz41oVCnNgBK9+vA==}
     hasBin: true
 
-  pixi-viewport@7.1.0:
-    resolution: {integrity: sha512-6CYUDEGImcmbE+kr8+QEBZQdz21nhkWXcKWzWMStWnhx4dqw7aNQEQVcYQ/0LgQamNOjFw7+vXehhwu4mT2ohQ==}
+  pixi-viewport@7.1.2:
+    resolution: {integrity: sha512-jQuMT+HpogZXo6k0du0nl2lGlEYzjFIP6caKa30luxVzTShqXhIA5pgkhtTU/CilG6ILcrB2WYfCQYYppBt2qg==}
     peerDependencies:
       pixi.js: '>=8'
 
@@ -2939,7 +2939,7 @@ snapshots:
       sonic-boom: 4.2.1
       thread-stream: 4.2.1
 
-  pixi-viewport@7.1.0(pixi.js@8.23.0):
+  pixi-viewport@7.1.2(pixi.js@8.23.0):
     dependencies:
       pixi.js: 8.23.0
 
